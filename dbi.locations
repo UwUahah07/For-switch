@@ -1,0 +1,12 @@
+[Location_0]
+Name=notUltraNX
+Type=ApacheHTTP
+URL=https://dbi.ultranx.ru/
+[Location_1]
+Name=notUltraNX EN
+Type=ApacheHTTP
+URL=https://dbi.ultranx.ru/en/
+[Location_2]
+Name=HOS
+Type=GitHub
+URL=github:THZoria/NX_Firmware
